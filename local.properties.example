@@ -1,0 +1,5 @@
+# copy to local.properties (git-ignored) and fill in
+sdk.dir=C\:\\Users\\you\\AppData\\Local\\Android\\Sdk
+face.license=PUT_YOUR_LICENCE_KEY_HERE
+sync.url=
+kiosk.pin=0000
